@@ -1,3 +1,4 @@
+---
 <div id="wiki-footer">
     <div class="footer-section">
         <h3>🌍 Connect With Us</h3>
