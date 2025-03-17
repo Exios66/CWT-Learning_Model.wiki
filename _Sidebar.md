@@ -13,4 +13,4 @@
 
 ## 👤 Contributors
 - [👨‍💻 Exios66](https://github.com/Exios66)
-- [👩‍💻 Contributor Name](https://github.com/)
+- [👩‍💻 Morningstar Developments](https://github.com/Morningstar-Developments)
